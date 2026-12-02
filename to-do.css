@@ -1,0 +1,169 @@
+   * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      min-height: 100vh;
+      background: radial-gradient(circle at top left, #1c1f26, #0d0f12 70%);
+      color: #f3f4f6;
+      font-family: 'Inter', sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 24px;
+    }
+
+    /* Luxury Card Container */
+    body > div {
+      background: rgba(24, 27, 32, 0.85);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      width: 100%;
+      max-width: 460px;
+      padding: 40px 36px;
+      border-radius: 20px;
+      border: 1px solid rgba(212, 175, 55, 0.25);
+      box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.75),
+                  0 0 30px rgba(212, 175, 55, 0.05);
+    }
+
+    /* Classy Serif Heading */
+    h1 {
+      font-family: 'Playfair Display', serif;
+      color: #f8fafc;
+      font-size: 30px;
+      font-weight: 600;
+      letter-spacing: 0.5px;
+      text-align: center;
+      margin-bottom: 28px;
+      position: relative;
+      padding-bottom: 14px;
+    }
+
+    h1::after {
+      content: "";
+      position: absolute;
+      bottom: 0;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 50px;
+      height: 2px;
+      background: linear-gradient(90deg, transparent, #d4af37, transparent);
+    }
+
+    /* Sleek Input Field */
+    input[type="text"] {
+      width: 100%;
+      padding: 14px 18px;
+      background: #111317;
+      color: #f3f4f6;
+      border: 1px solid #2d3139;
+      border-radius: 12px;
+      font-size: 14px;
+      letter-spacing: 0.3px;
+      outline: none;
+      transition: all 0.3s ease;
+    }
+
+    input[type="text"]::placeholder {
+      color: #6b7280;
+    }
+
+    input[type="text"]:focus {
+      border-color: #d4af37;
+      box-shadow: 0 0 0 3px rgba(212, 175, 55, 0.12);
+    }
+
+    /* Champagne Gold Button */
+    input[type="submit"] {
+      width: 100%;
+      padding: 14px;
+      background: linear-gradient(135deg, #e5c158 0%, #b88a28 100%);
+      color: #0d0f12;
+      border: none;
+      border-radius: 12px;
+      font-size: 14px;
+      font-weight: 600;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      cursor: pointer;
+      margin-top: 16px;
+      box-shadow: 0 8px 20px rgba(212, 175, 55, 0.2);
+      transition: all 0.3s ease;
+    }
+
+    input[type="submit"]:hover {
+      background: linear-gradient(135deg, #efd073 0%, #c99a32 100%);
+      transform: translateY(-2px);
+      box-shadow: 0 12px 24px rgba(212, 175, 55, 0.3);
+    }
+
+    input[type="submit"]:active {
+      transform: translateY(0);
+    }
+
+    /* Task List & Custom Scrollbar */
+    ul#result {
+      list-style: none;
+      max-height: 290px;
+      overflow-y: auto;
+      padding-right: 4px;
+    }
+
+    ul#result::-webkit-scrollbar {
+      width: 4px;
+    }
+
+    ul#result::-webkit-scrollbar-thumb {
+      background: #2d3139;
+      border-radius: 4px;
+    }
+
+    ul#result li {
+      background: rgba(17, 19, 23, 0.9);
+      color: #e5e7eb;
+      padding: 14px 16px;
+      border-radius: 12px;
+      margin-bottom: 12px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 14px;
+      border: 1px solid #242830;
+      border-left: 3px solid #d4af37;
+      transition: all 0.25s ease;
+      word-break: break-word;
+      animation: fadeSlide 0.35s ease;
+    }
+
+    ul#result li:hover {
+      border-color: rgba(212, 175, 55, 0.4);
+      background: #16191f;
+    }
+
+    /* Minimalist Delete Button */
+    ul#result li button {
+      background: transparent;
+      color: #9ca3af;
+      border: 1px solid #2d3139;
+      padding: 5px 12px;
+      border-radius: 8px;
+      font-size: 12px;
+      font-weight: 500;
+      cursor: pointer;
+      margin-left: 12px;
+      transition: all 0.25s ease;
+    }
+
+    ul#result li button:hover {
+      background: rgba(220, 38, 38, 0.15);
+      color: #f87171;
+      border-color: rgba(220, 38, 38, 0.4);
+    }
+
+    @keyframes fadeSlide {
+      from { opacity: 0; transform: translateY(8px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
